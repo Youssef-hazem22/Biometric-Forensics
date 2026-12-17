@@ -37,51 +37,6 @@ The main research question is:
 
 The project consists of two main processing pipelines: Face Recognition and Fingerprint Recognition. Both systems undergo data preparation, feature extraction, identification, verification, and robustness experiments.
 
-### Overall Pipeline
-
-```mermaid
-flowchart TD
-    A(["Biometric Forensics"])
-
-    subgraph FACE["Face Recognition"]
-        direction TB
-        B1[("LFW Dataset")] --> B2["Data Preparation"]
-        B2 --> B3["Feature Extraction<br/>Face Embeddings"]
-        B3 --> B4["Identification & Verification"]
-        B4 --> B5["Noise & Blur Tests"]
-    end
-
-    subgraph FINGER["Fingerprint Recognition"]
-        direction TB
-        C1[("SOCOFing Dataset")] --> C2["Data Preparation"]
-        C2 --> C3["Feature Extraction<br/>Fingerprint Features"]
-        C3 --> C4["Identification & Verification"]
-        C4 --> C5["Noise & Blur Tests"]
-        C4 --> C6["Alteration Tests"]
-    end
-
-    A --> B1
-    A --> C1
-
-    B5 --> R["Results Analysis<br/>Identification Error Rate · HTER"]
-    C5 --> R
-    C6 --> R
-
-    R --> S["Final Comparison"]
-    S --> T(["CSV Reports & Charts"])
-
-    classDef face fill:#e8f1fb,stroke:#4a7fb5,color:#1a1a1a
-    classDef finger fill:#eaf5ec,stroke:#4f9464,color:#1a1a1a
-    classDef shared fill:#f2f2f2,stroke:#777,color:#1a1a1a
-
-    class B1,B2,B3,B4,B5 face
-    class C1,C2,C3,C4,C5,C6 finger
-    class A,R,S,T shared
-
-    style FACE fill:none,stroke:#4a7fb5
-    style FINGER fill:none,stroke:#4f9464
-```
-
 ### Pipeline Stages
 
 1. **Data Preparation:** Load and organize the biometric datasets and prepare enrollment and testing samples.
