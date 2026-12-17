@@ -1,0 +1,10 @@
+Alteration_Level,Alteration_Type,Total_Images,Correct,Incorrect,Feature_Extraction_Failures,Accuracy,Error_Rate
+Easy,CR,597,499,98,0,83.58,16.42
+Easy,Obl,597,518,79,0,86.77,13.23
+Easy,Zcut,599,599,0,0,100.0,0.0
+Medium,CR,505,315,190,0,62.38,37.62
+Medium,Obl,593,394,199,0,66.44,33.56
+Medium,Zcut,538,482,56,0,89.59,10.41
+Hard,CR,421,358,63,0,85.04,14.96
+Hard,Obl,593,306,287,0,51.6,48.4
+Hard,Zcut,291,171,120,0,58.76,41.24

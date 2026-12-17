@@ -1,0 +1,908 @@
+Actual Person,Predicted Person,Similarity,Correct
+Hugo Chavez,Hugo Chavez,0.7392,True
+George W Bush,George W Bush,0.8909,True
+George W Bush,George W Bush,0.7748,True
+Hans Blix,Hans Blix,0.6062,True
+Colin Powell,Colin Powell,0.7852,True
+John Ashcroft,John Ashcroft,0.7838,True
+Ariel Sharon,Ariel Sharon,0.8326,True
+Gerhard Schroeder,Gerhard Schroeder,0.6112,True
+Silvio Berlusconi,Silvio Berlusconi,0.8086,True
+Amelie Mauresmo,Amelie Mauresmo,0.6686,True
+Alejandro Toledo,Alejandro Toledo,0.7921,True
+Gray Davis,Gray Davis,0.7915,True
+John Ashcroft,John Ashcroft,0.8038,True
+Colin Powell,Colin Powell,0.8344,True
+Atal Bihari Vajpayee,Atal Bihari Vajpayee,0.808,True
+Lindsay Davenport,Lindsay Davenport,0.7058,True
+Winona Ryder,Winona Ryder,0.6105,True
+Lindsay Davenport,Lindsay Davenport,0.676,True
+Colin Powell,Colin Powell,0.6261,True
+Jose Maria Aznar,Jose Maria Aznar,0.7729,True
+Donald Rumsfeld,Donald Rumsfeld,0.6654,True
+George W Bush,George W Bush,0.8162,True
+John Ashcroft,John Ashcroft,0.7615,True
+Ariel Sharon,Ariel Sharon,0.6189,True
+Andre Agassi,Andre Agassi,0.6879,True
+George W Bush,George W Bush,0.8408,True
+Jeremy Greenstock,Jeremy Greenstock,0.8106,True
+Serena Williams,Serena Williams,0.7048,True
+George W Bush,George W Bush,0.7517,True
+George W Bush,George W Bush,0.8367,True
+Tony Blair,Tony Blair,0.6405,True
+Jacques Chirac,Jacques Chirac,0.744,True
+Tony Blair,Tony Blair,0.7761,True
+Hugo Chavez,Hugo Chavez,0.7554,True
+George W Bush,George W Bush,0.817,True
+Lleyton Hewitt,Lleyton Hewitt,0.6578,True
+Serena Williams,Serena Williams,0.607,True
+Serena Williams,Serena Williams,0.7871,True
+Tony Blair,Tony Blair,0.6309,True
+George W Bush,George W Bush,0.8444,True
+Roh Moo-hyun,Roh Moo-hyun,0.738,True
+Ariel Sharon,Ariel Sharon,0.8304,True
+Ricardo Lagos,Ricardo Lagos,0.8217,True
+Donald Rumsfeld,Donald Rumsfeld,0.7742,True
+Colin Powell,Colin Powell,0.7382,True
+Vladimir Putin,Vladimir Putin,0.5365,True
+Jose Maria Aznar,Jose Maria Aznar,0.749,True
+George W Bush,George W Bush,0.7151,True
+Andre Agassi,Andre Agassi,0.3848,True
+George W Bush,George W Bush,0.7291,True
+Ariel Sharon,Ariel Sharon,0.7533,True
+George W Bush,George W Bush,0.8163,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.6891,True
+Colin Powell,Colin Powell,0.7859,True
+Ricardo Lagos,Ricardo Lagos,0.7248,True
+Rudolph Giuliani,Rudolph Giuliani,0.7776,True
+Junichiro Koizumi,Junichiro Koizumi,0.8934,True
+George W Bush,George W Bush,0.6343,True
+Donald Rumsfeld,Donald Rumsfeld,0.7348,True
+Tony Blair,Tony Blair,0.4992,True
+George W Bush,George W Bush,0.6619,True
+Colin Powell,Colin Powell,0.6738,True
+Silvio Berlusconi,Silvio Berlusconi,0.8072,True
+Jennifer Aniston,Jennifer Aniston,0.8164,True
+George W Bush,George W Bush,0.7093,True
+Naomi Watts,Naomi Watts,0.682,True
+Gray Davis,Gray Davis,0.7211,True
+Gerhard Schroeder,Gerhard Schroeder,0.7016,True
+Jacques Chirac,Jacques Chirac,0.7829,True
+George W Bush,George W Bush,0.7646,True
+Colin Powell,Colin Powell,0.7172,True
+Pete Sampras,Pete Sampras,0.7247,True
+Tom Ridge,Tom Ridge,0.801,True
+George W Bush,George W Bush,0.8518,True
+George W Bush,George W Bush,0.8134,True
+Colin Powell,Colin Powell,0.7765,True
+George W Bush,George W Bush,0.7324,True
+Tony Blair,Tony Blair,0.7048,True
+Colin Powell,Colin Powell,0.8048,True
+Colin Powell,Colin Powell,0.8136,True
+Colin Powell,Colin Powell,0.8043,True
+Recep Tayyip Erdogan,Recep Tayyip Erdogan,0.7665,True
+Andre Agassi,Andre Agassi,0.5877,True
+Junichiro Koizumi,Junichiro Koizumi,0.8138,True
+Jean Chretien,Jean Chretien,0.6815,True
+Hugo Chavez,Hugo Chavez,0.6639,True
+David Beckham,David Beckham,0.7365,True
+Bill Clinton,Bill Clinton,0.8058,True
+Ariel Sharon,Ariel Sharon,0.6483,True
+Carlos Menem,Carlos Menem,0.6847,True
+Gerhard Schroeder,Gerhard Schroeder,0.6709,True
+Recep Tayyip Erdogan,Recep Tayyip Erdogan,0.7388,True
+Andre Agassi,Andre Agassi,0.6241,True
+Jacques Chirac,Jacques Chirac,0.5101,True
+Jeremy Greenstock,Jeremy Greenstock,0.5952,True
+Vladimir Putin,Vladimir Putin,0.7253,True
+Igor Ivanov,Igor Ivanov,0.7569,True
+David Beckham,David Beckham,0.8046,True
+George W Bush,George W Bush,0.781,True
+Jacques Chirac,Jacques Chirac,0.6644,True
+Tom Ridge,Tom Ridge,0.6857,True
+Rudolph Giuliani,Rudolph Giuliani,0.5212,True
+Mahmoud Abbas,Mahmoud Abbas,0.6562,True
+Saddam Hussein,Saddam Hussein,0.8764,True
+Jacques Chirac,Jacques Chirac,0.8654,True
+Colin Powell,Colin Powell,0.7687,True
+Vladimir Putin,Vladimir Putin,0.7333,True
+Junichiro Koizumi,Junichiro Koizumi,0.8249,True
+Roh Moo-hyun,Roh Moo-hyun,0.8222,True
+Ariel Sharon,Ariel Sharon,0.7768,True
+Alvaro Uribe,Alvaro Uribe,0.7191,True
+Gerhard Schroeder,Gerhard Schroeder,0.6663,True
+Saddam Hussein,Saddam Hussein,0.8506,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.7511,True
+Hugo Chavez,Hugo Chavez,0.8074,True
+Hans Blix,Hans Blix,0.7459,True
+Jennifer Lopez,Jennifer Lopez,0.6154,True
+George W Bush,George W Bush,0.7674,True
+Gerhard Schroeder,Gerhard Schroeder,0.6999,True
+Pete Sampras,Pete Sampras,0.8231,True
+Tom Ridge,Tom Ridge,0.773,True
+Nestor Kirchner,Nestor Kirchner,0.8068,True
+Saddam Hussein,Saddam Hussein,0.7076,True
+Megawati Sukarnoputri,Megawati Sukarnoputri,0.7866,True
+Roh Moo-hyun,Roh Moo-hyun,0.909,True
+Recep Tayyip Erdogan,Recep Tayyip Erdogan,0.841,True
+Ariel Sharon,Ariel Sharon,0.8499,True
+Juan Carlos Ferrero,Juan Carlos Ferrero,0.692,True
+Colin Powell,Colin Powell,0.6864,True
+Serena Williams,Serena Williams,0.8421,True
+Kofi Annan,Kofi Annan,0.8462,True
+Mahmoud Abbas,Mahmoud Abbas,0.7016,True
+George W Bush,George W Bush,0.7528,True
+Carlos Menem,Carlos Menem,0.788,True
+David Beckham,David Beckham,0.7286,True
+George W Bush,George W Bush,0.785,True
+George W Bush,George W Bush,0.7982,True
+Andre Agassi,Andre Agassi,0.7783,True
+Colin Powell,Colin Powell,0.7607,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.7516,True
+John Negroponte,John Negroponte,0.7559,True
+Gerhard Schroeder,Gerhard Schroeder,0.5634,True
+Recep Tayyip Erdogan,Hamid Karzai,0.3669,False
+Colin Powell,Colin Powell,0.7914,True
+George W Bush,George W Bush,0.7893,True
+Donald Rumsfeld,Donald Rumsfeld,0.8449,True
+Hugo Chavez,Hugo Chavez,0.6364,True
+George W Bush,George W Bush,0.7808,True
+Donald Rumsfeld,Donald Rumsfeld,0.7649,True
+Vicente Fox,Vicente Fox,0.6018,True
+Laura Bush,Laura Bush,0.8123,True
+Alvaro Uribe,Alvaro Uribe,0.6134,True
+Andre Agassi,Andre Agassi,0.7116,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.6318,True
+Ariel Sharon,Ariel Sharon,0.8293,True
+Donald Rumsfeld,Donald Rumsfeld,0.8247,True
+Colin Powell,Colin Powell,0.7667,True
+Tony Blair,Tony Blair,0.7633,True
+George W Bush,George W Bush,0.7503,True
+Michael Bloomberg,Michael Bloomberg,0.6376,True
+Colin Powell,Colin Powell,0.6398,True
+George Robertson,George Robertson,0.5387,True
+Andre Agassi,Andre Agassi,0.7844,True
+Alvaro Uribe,Alvaro Uribe,0.7699,True
+John Negroponte,John Negroponte,0.758,True
+Jean Chretien,Jean Chretien,0.3227,True
+Paul Bremer,Paul Bremer,0.7301,True
+Jean Chretien,Jean Chretien,0.7069,True
+Laura Bush,Laura Bush,0.742,True
+Colin Powell,Colin Powell,0.8629,True
+George W Bush,George W Bush,0.8858,True
+Ariel Sharon,Ariel Sharon,0.774,True
+Winona Ryder,Winona Ryder,0.7473,True
+Colin Powell,Colin Powell,0.8018,True
+Kofi Annan,Kofi Annan,0.6735,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.7087,True
+Angelina Jolie,Angelina Jolie,0.7589,True
+George W Bush,George W Bush,0.7871,True
+Gerhard Schroeder,Gerhard Schroeder,0.6753,True
+George W Bush,George W Bush,0.7347,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.7931,True
+George W Bush,George W Bush,0.7783,True
+George W Bush,George W Bush,0.6561,True
+Jacques Chirac,Jacques Chirac,0.8092,True
+Kofi Annan,Kofi Annan,0.7195,True
+Gray Davis,Gray Davis,0.7987,True
+Donald Rumsfeld,Saddam Hussein,0.1535,False
+Tiger Woods,Tiger Woods,0.5434,True
+George W Bush,George W Bush,0.6908,True
+Laura Bush,Laura Bush,0.7354,True
+Gerhard Schroeder,Gerhard Schroeder,0.4984,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.6449,True
+Tony Blair,Tony Blair,0.5941,True
+Mahmoud Abbas,Mahmoud Abbas,0.8451,True
+Jennifer Lopez,Jennifer Lopez,0.523,True
+Atal Bihari Vajpayee,Atal Bihari Vajpayee,0.8239,True
+Gerhard Schroeder,Gerhard Schroeder,0.7765,True
+Donald Rumsfeld,Donald Rumsfeld,0.7477,True
+Tom Daschle,Tom Daschle,0.7866,True
+Hans Blix,Hans Blix,0.7693,True
+Gerhard Schroeder,Gerhard Schroeder,0.4415,True
+Ariel Sharon,Ariel Sharon,0.8305,True
+Gerhard Schroeder,Gerhard Schroeder,0.6858,True
+David Beckham,David Beckham,0.3754,True
+Jacques Chirac,Jacques Chirac,0.7371,True
+Hans Blix,Hans Blix,0.845,True
+Nestor Kirchner,Nestor Kirchner,0.7819,True
+George W Bush,George W Bush,0.8053,True
+George W Bush,George W Bush,0.832,True
+Megawati Sukarnoputri,Megawati Sukarnoputri,0.8459,True
+Hamid Karzai,Hamid Karzai,0.7587,True
+George W Bush,George W Bush,0.7592,True
+Vladimir Putin,Vladimir Putin,0.6522,True
+Jean Chretien,Jean Chretien,0.6668,True
+Hamid Karzai,Hamid Karzai,0.5494,True
+Jean Chretien,Jean Chretien,0.6804,True
+Jennifer Capriati,Jennifer Capriati,0.4991,True
+Gerhard Schroeder,Gerhard Schroeder,0.6907,True
+Amelie Mauresmo,Amelie Mauresmo,0.7517,True
+George Robertson,George Robertson,0.7046,True
+George W Bush,George W Bush,0.8076,True
+Donald Rumsfeld,Donald Rumsfeld,0.7659,True
+Tom Ridge,Tom Ridge,0.7821,True
+George W Bush,George W Bush,0.7977,True
+Naomi Watts,Naomi Watts,0.7813,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.7581,True
+Laura Bush,Laura Bush,0.7202,True
+Junichiro Koizumi,Junichiro Koizumi,0.8538,True
+Bill Clinton,Bill Clinton,0.7558,True
+John Negroponte,John Negroponte,0.7858,True
+Lleyton Hewitt,Lleyton Hewitt,0.7699,True
+George W Bush,George W Bush,0.7181,True
+George W Bush,George W Bush,0.7978,True
+Ricardo Lagos,Ricardo Lagos,0.6124,True
+Tom Daschle,Tom Daschle,0.7778,True
+Jiang Zemin,Jiang Zemin,0.745,True
+Colin Powell,Colin Powell,0.79,True
+Lleyton Hewitt,Lleyton Hewitt,0.5909,True
+Vicente Fox,Vicente Fox,0.6914,True
+Hugo Chavez,Hugo Chavez,0.777,True
+Mahmoud Abbas,Mahmoud Abbas,0.6266,True
+Gray Davis,Gray Davis,0.819,True
+Junichiro Koizumi,Junichiro Koizumi,0.81,True
+Atal Bihari Vajpayee,Atal Bihari Vajpayee,0.6986,True
+Nestor Kirchner,Nestor Kirchner,0.7879,True
+Lindsay Davenport,Lindsay Davenport,0.7886,True
+Jennifer Capriati,Jennifer Capriati,0.7967,True
+Colin Powell,Colin Powell,0.7694,True
+Ariel Sharon,Ariel Sharon,0.7921,True
+Alvaro Uribe,Alvaro Uribe,0.5589,True
+George W Bush,George W Bush,0.8323,True
+Jack Straw,Jack Straw,0.7652,True
+George W Bush,George W Bush,0.8226,True
+Donald Rumsfeld,Donald Rumsfeld,0.7277,True
+Hans Blix,Hans Blix,0.5271,True
+Hugo Chavez,Hugo Chavez,0.7828,True
+Roh Moo-hyun,Roh Moo-hyun,0.9183,True
+Jose Maria Aznar,Jose Maria Aznar,0.7727,True
+Tom Daschle,Tom Daschle,0.4972,True
+David Beckham,David Beckham,0.7958,True
+Paul Bremer,Paul Bremer,0.7317,True
+Donald Rumsfeld,Donald Rumsfeld,0.8328,True
+Tony Blair,Tony Blair,0.832,True
+Hugo Chavez,Hugo Chavez,0.7416,True
+Megawati Sukarnoputri,Megawati Sukarnoputri,0.8596,True
+Ariel Sharon,Ariel Sharon,0.795,True
+Colin Powell,Colin Powell,0.7707,True
+Bill Clinton,Bill Clinton,0.7588,True
+Juan Carlos Ferrero,Juan Carlos Ferrero,0.5059,True
+Lleyton Hewitt,Lleyton Hewitt,0.7694,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.7999,True
+George W Bush,George W Bush,0.6772,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.7253,True
+Colin Powell,Colin Powell,0.731,True
+Jennifer Aniston,Jennifer Aniston,0.6985,True
+Lindsay Davenport,Lindsay Davenport,0.5636,True
+Alejandro Toledo,Alejandro Toledo,0.8301,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.7402,True
+Silvio Berlusconi,Silvio Berlusconi,0.7227,True
+Kofi Annan,Kofi Annan,0.713,True
+Tony Blair,Tony Blair,0.7694,True
+Vicente Fox,Vicente Fox,0.7513,True
+George W Bush,George W Bush,0.4965,True
+Tony Blair,Tony Blair,0.5418,True
+Gerhard Schroeder,Gerhard Schroeder,0.7966,True
+John Ashcroft,John Ashcroft,0.7353,True
+Gerhard Schroeder,Gerhard Schroeder,0.7701,True
+Andre Agassi,Andre Agassi,0.6769,True
+George W Bush,George W Bush,0.8507,True
+Serena Williams,Serena Williams,0.7435,True
+Jennifer Lopez,Jennifer Lopez,0.7666,True
+John Ashcroft,John Ashcroft,0.8043,True
+George W Bush,George W Bush,0.8098,True
+Tony Blair,Tony Blair,0.7603,True
+Jacques Chirac,Jacques Chirac,0.7411,True
+Silvio Berlusconi,Silvio Berlusconi,0.5679,True
+Colin Powell,Colin Powell,0.8701,True
+George W Bush,George W Bush,0.5556,True
+Amelie Mauresmo,Amelie Mauresmo,0.8342,True
+Colin Powell,Colin Powell,0.5315,True
+Lindsay Davenport,Lindsay Davenport,0.8049,True
+Alvaro Uribe,Alvaro Uribe,0.7133,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.6593,True
+George W Bush,George W Bush,0.7371,True
+Nestor Kirchner,Nestor Kirchner,0.8534,True
+Laura Bush,Laura Bush,0.5465,True
+George W Bush,George W Bush,0.8014,True
+Mahmoud Abbas,Saddam Hussein,0.3023,False
+Colin Powell,Colin Powell,0.7832,True
+John Negroponte,John Negroponte,0.7936,True
+Jose Maria Aznar,Jose Maria Aznar,0.828,True
+Tony Blair,Tony Blair,0.7132,True
+Saddam Hussein,Saddam Hussein,0.8549,True
+Carlos Menem,Carlos Menem,0.5713,True
+Tony Blair,Tony Blair,0.5692,True
+Jean Chretien,Jean Chretien,0.6495,True
+Colin Powell,Colin Powell,0.8165,True
+Tony Blair,Tony Blair,0.6893,True
+Jeremy Greenstock,Jeremy Greenstock,0.831,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.7915,True
+Bill Clinton,Bill Clinton,0.7358,True
+Kofi Annan,Kofi Annan,0.7272,True
+George W Bush,George W Bush,0.5596,True
+George W Bush,George W Bush,0.6127,True
+George W Bush,George W Bush,0.825,True
+Alvaro Uribe,Alvaro Uribe,0.5973,True
+Angelina Jolie,Angelina Jolie,0.6712,True
+George W Bush,George W Bush,0.7795,True
+Serena Williams,Serena Williams,0.7207,True
+Alejandro Toledo,Alejandro Toledo,0.7825,True
+Megawati Sukarnoputri,Megawati Sukarnoputri,0.8166,True
+Vladimir Putin,Vladimir Putin,0.4095,True
+George W Bush,George W Bush,0.7392,True
+Jennifer Capriati,Jennifer Capriati,0.5642,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.8086,True
+Laura Bush,Laura Bush,0.8036,True
+Serena Williams,Serena Williams,0.7644,True
+Colin Powell,Colin Powell,0.7981,True
+Junichiro Koizumi,Junichiro Koizumi,0.7828,True
+George W Bush,George W Bush,0.8503,True
+Tony Blair,Tony Blair,0.673,True
+Gerhard Schroeder,Gerhard Schroeder,0.6421,True
+George W Bush,George W Bush,0.6408,True
+George W Bush,George W Bush,0.8114,True
+Roh Moo-hyun,Roh Moo-hyun,0.9159,True
+George W Bush,George W Bush,0.8314,True
+Colin Powell,Colin Powell,0.8619,True
+Tony Blair,Tony Blair,0.6976,True
+John Negroponte,John Negroponte,0.8158,True
+Silvio Berlusconi,Silvio Berlusconi,0.786,True
+George W Bush,George W Bush,0.8603,True
+George W Bush,George W Bush,0.7563,True
+Rudolph Giuliani,Rudolph Giuliani,0.6898,True
+George W Bush,George W Bush,0.7647,True
+Ariel Sharon,Ariel Sharon,0.6915,True
+George W Bush,George W Bush,0.8143,True
+Colin Powell,Colin Powell,0.8181,True
+George W Bush,George W Bush,0.713,True
+George W Bush,George W Bush,0.781,True
+Ariel Sharon,Ariel Sharon,0.418,True
+Jeremy Greenstock,Jeremy Greenstock,0.5309,True
+Tony Blair,Tony Blair,0.7734,True
+John Ashcroft,John Ashcroft,0.8783,True
+Atal Bihari Vajpayee,Atal Bihari Vajpayee,0.8601,True
+Alejandro Toledo,Alejandro Toledo,0.7681,True
+Carlos Menem,Carlos Menem,0.7898,True
+George W Bush,George W Bush,0.6815,True
+George W Bush,George W Bush,0.7902,True
+Vicente Fox,Vicente Fox,0.7974,True
+Colin Powell,Colin Powell,0.8756,True
+Jennifer Capriati,Jennifer Capriati,0.5086,True
+George W Bush,George W Bush,0.8572,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.6497,True
+Tiger Woods,Tiger Woods,0.4642,True
+Roh Moo-hyun,Roh Moo-hyun,0.8929,True
+Jacques Chirac,Jacques Chirac,0.6562,True
+Tom Ridge,Tom Ridge,0.8867,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.5418,True
+Tom Ridge,Tom Ridge,0.7056,True
+Gerhard Schroeder,Gerhard Schroeder,0.6864,True
+George W Bush,George W Bush,0.7582,True
+Hugo Chavez,Hugo Chavez,0.5493,True
+George W Bush,George W Bush,0.7353,True
+Junichiro Koizumi,Junichiro Koizumi,0.8128,True
+Donald Rumsfeld,Donald Rumsfeld,0.7726,True
+George W Bush,George W Bush,0.7386,True
+George W Bush,George W Bush,0.8588,True
+Ariel Sharon,Ariel Sharon,0.6828,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.795,True
+David Beckham,David Beckham,0.5642,True
+Ricardo Lagos,Ricardo Lagos,0.8465,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.7836,True
+Jean Chretien,Jean Chretien,0.7475,True
+Serena Williams,Serena Williams,0.5632,True
+George W Bush,George W Bush,0.8462,True
+Michael Bloomberg,Michael Bloomberg,0.74,True
+Guillermo Coria,Guillermo Coria,0.7677,True
+Kofi Annan,Kofi Annan,0.6058,True
+Tony Blair,Tony Blair,0.8222,True
+George Robertson,George Robertson,0.7105,True
+Tony Blair,Tony Blair,0.6567,True
+Junichiro Koizumi,Junichiro Koizumi,0.8539,True
+Tom Daschle,Tom Daschle,0.7307,True
+George W Bush,George W Bush,0.8104,True
+Vladimir Putin,Vladimir Putin,0.7645,True
+Alejandro Toledo,Alejandro Toledo,0.751,True
+George W Bush,George W Bush,0.845,True
+George W Bush,George W Bush,0.7604,True
+John Ashcroft,John Ashcroft,0.7963,True
+Serena Williams,Serena Williams,0.7376,True
+Colin Powell,Colin Powell,0.8352,True
+Donald Rumsfeld,Donald Rumsfeld,0.6901,True
+Jennifer Lopez,Jennifer Lopez,0.6671,True
+George W Bush,George W Bush,0.7538,True
+Donald Rumsfeld,Donald Rumsfeld,0.7483,True
+Nestor Kirchner,Nestor Kirchner,0.8312,True
+Gerhard Schroeder,Gerhard Schroeder,0.7512,True
+George W Bush,George W Bush,0.7441,True
+Jean Chretien,Jean Chretien,0.6158,True
+Jeremy Greenstock,Jeremy Greenstock,0.801,True
+Junichiro Koizumi,Junichiro Koizumi,0.8486,True
+Gerhard Schroeder,Gerhard Schroeder,0.5082,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.8544,True
+Michael Bloomberg,Michael Bloomberg,0.7233,True
+Jiang Zemin,Jiang Zemin,0.7805,True
+George W Bush,George W Bush,0.814,True
+George W Bush,George W Bush,0.8019,True
+George W Bush,George W Bush,0.8857,True
+Vicente Fox,Vicente Fox,0.7493,True
+Guillermo Coria,Guillermo Coria,0.6261,True
+Donald Rumsfeld,Donald Rumsfeld,0.8235,True
+Donald Rumsfeld,Donald Rumsfeld,0.7811,True
+Saddam Hussein,Saddam Hussein,0.8128,True
+Bill Clinton,Bill Clinton,0.8125,True
+Junichiro Koizumi,Junichiro Koizumi,0.7579,True
+Naomi Watts,Naomi Watts,0.5158,True
+Hugo Chavez,Hugo Chavez,0.5563,True
+Hans Blix,Hans Blix,0.6949,True
+Winona Ryder,Winona Ryder,0.5521,True
+Jacques Chirac,Jacques Chirac,0.7277,True
+Jennifer Capriati,Jennifer Capriati,0.6873,True
+Jennifer Aniston,Jennifer Aniston,0.7914,True
+Bill Clinton,Bill Clinton,0.7005,True
+Alejandro Toledo,Alejandro Toledo,0.6064,True
+John Ashcroft,John Ashcroft,0.8644,True
+Jean Chretien,Jean Chretien,0.7576,True
+Guillermo Coria,Guillermo Coria,0.7718,True
+Jennifer Aniston,Jennifer Aniston,0.6966,True
+George W Bush,George W Bush,0.7187,True
+Colin Powell,Colin Powell,0.8351,True
+Colin Powell,Colin Powell,0.7746,True
+George W Bush,George W Bush,0.7986,True
+Hugo Chavez,Hugo Chavez,0.7373,True
+Tony Blair,Tony Blair,0.3979,True
+Jennifer Capriati,Jennifer Capriati,0.8541,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.6631,True
+George Robertson,George Robertson,0.7782,True
+George W Bush,George W Bush,0.7536,True
+John Ashcroft,John Ashcroft,0.8049,True
+Lleyton Hewitt,Lleyton Hewitt,0.534,True
+Jennifer Aniston,Jennifer Aniston,0.6909,True
+George W Bush,George W Bush,0.8494,True
+Hans Blix,Hans Blix,0.7692,True
+Rudolph Giuliani,Rudolph Giuliani,0.7077,True
+Silvio Berlusconi,Silvio Berlusconi,0.8083,True
+George W Bush,George W Bush,0.8728,True
+Colin Powell,Colin Powell,0.5984,True
+Carlos Menem,Carlos Menem,0.788,True
+Mahmoud Abbas,Mahmoud Abbas,0.6597,True
+Juan Carlos Ferrero,Juan Carlos Ferrero,0.7769,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.773,True
+George W Bush,George W Bush,0.7199,True
+Serena Williams,Serena Williams,0.7168,True
+Angelina Jolie,Angelina Jolie,0.7327,True
+Ricardo Lagos,Ricardo Lagos,0.7199,True
+Colin Powell,Colin Powell,0.8148,True
+Tiger Woods,Tiger Woods,0.778,True
+Kofi Annan,Kofi Annan,0.8639,True
+George W Bush,George W Bush,0.8565,True
+Colin Powell,Colin Powell,0.8107,True
+Junichiro Koizumi,Junichiro Koizumi,0.7678,True
+George W Bush,George W Bush,0.7427,True
+Lindsay Davenport,Lindsay Davenport,0.7395,True
+Donald Rumsfeld,Donald Rumsfeld,0.6228,True
+John Ashcroft,John Ashcroft,0.6413,True
+George W Bush,George W Bush,0.7399,True
+George W Bush,George W Bush,0.8127,True
+George W Bush,George W Bush,0.7498,True
+Rudolph Giuliani,Rudolph Giuliani,0.682,True
+Jean Chretien,Jean Chretien,0.7935,True
+Paul Bremer,Paul Bremer,0.7018,True
+Gerhard Schroeder,Gerhard Schroeder,0.7636,True
+Tony Blair,Tony Blair,0.6336,True
+Silvio Berlusconi,Silvio Berlusconi,0.722,True
+Tony Blair,Tony Blair,0.66,True
+George W Bush,George W Bush,0.7817,True
+George W Bush,George W Bush,0.5892,True
+Jennifer Capriati,Jennifer Capriati,0.6993,True
+Hans Blix,Hans Blix,0.6342,True
+Junichiro Koizumi,Junichiro Koizumi,0.8756,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.8016,True
+Gerhard Schroeder,Gerhard Schroeder,0.6053,True
+Colin Powell,Colin Powell,0.7503,True
+George W Bush,George W Bush,0.875,True
+Hamid Karzai,Hamid Karzai,0.7385,True
+Colin Powell,Colin Powell,0.8308,True
+Colin Powell,Colin Powell,0.8466,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.7593,True
+Lleyton Hewitt,Lleyton Hewitt,0.7413,True
+Ariel Sharon,Ariel Sharon,0.8016,True
+Ariel Sharon,Ariel Sharon,0.6273,True
+George W Bush,George W Bush,0.6936,True
+Vicente Fox,Vicente Fox,0.6056,True
+Colin Powell,Colin Powell,0.7748,True
+George W Bush,George W Bush,0.8192,True
+George W Bush,George W Bush,0.7592,True
+Pete Sampras,Pete Sampras,0.6557,True
+Gray Davis,Gray Davis,0.749,True
+Colin Powell,Colin Powell,0.8036,True
+Jean Chretien,Jean Chretien,0.6832,True
+Serena Williams,Serena Williams,0.7236,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.7046,True
+Igor Ivanov,Igor Ivanov,0.6246,True
+Alvaro Uribe,Alvaro Uribe,0.6282,True
+Winona Ryder,Winona Ryder,0.7416,True
+Recep Tayyip Erdogan,Recep Tayyip Erdogan,0.5685,True
+Rudolph Giuliani,Rudolph Giuliani,0.5792,True
+Hans Blix,Hans Blix,0.7181,True
+John Ashcroft,John Ashcroft,0.8027,True
+George W Bush,George W Bush,0.6597,True
+Silvio Berlusconi,Silvio Berlusconi,0.6426,True
+Colin Powell,Colin Powell,0.7366,True
+Hamid Karzai,Hamid Karzai,0.1983,True
+Naomi Watts,Naomi Watts,0.7601,True
+Jean Chretien,Jean Chretien,0.5327,True
+John Negroponte,John Negroponte,0.7935,True
+Amelie Mauresmo,Amelie Mauresmo,0.7791,True
+Donald Rumsfeld,Donald Rumsfeld,0.6786,True
+Naomi Watts,Naomi Watts,0.609,True
+Megawati Sukarnoputri,Megawati Sukarnoputri,0.6575,True
+Ariel Sharon,Ariel Sharon,0.7903,True
+George W Bush,George W Bush,0.755,True
+Gerhard Schroeder,Gerhard Schroeder,0.8032,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.8039,True
+Jacques Chirac,Jacques Chirac,0.6496,True
+John Ashcroft,John Ashcroft,0.8397,True
+Paul Bremer,Paul Bremer,0.8342,True
+George W Bush,George W Bush,0.9045,True
+Jean Chretien,Jean Chretien,0.6152,True
+George W Bush,George W Bush,0.8367,True
+Kofi Annan,Kofi Annan,0.738,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.7085,True
+Jack Straw,Jack Straw,0.7002,True
+Colin Powell,Colin Powell,0.5709,True
+Jean Chretien,Jean Chretien,0.6562,True
+Alejandro Toledo,Alejandro Toledo,0.8518,True
+Donald Rumsfeld,Donald Rumsfeld,0.5966,True
+Alvaro Uribe,Alvaro Uribe,0.6031,True
+Donald Rumsfeld,Donald Rumsfeld,0.7775,True
+George W Bush,George W Bush,0.816,True
+Gerhard Schroeder,Gerhard Schroeder,0.7268,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.7486,True
+Igor Ivanov,Igor Ivanov,0.7438,True
+Tony Blair,Tony Blair,0.6524,True
+Gerhard Schroeder,Gerhard Schroeder,0.7831,True
+Serena Williams,Serena Williams,0.5757,True
+Jose Maria Aznar,Jose Maria Aznar,0.8255,True
+George W Bush,George W Bush,0.892,True
+Tony Blair,Tony Blair,0.8174,True
+Jeremy Greenstock,Jeremy Greenstock,0.7001,True
+Jennifer Capriati,Jennifer Capriati,0.8657,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.8175,True
+Jack Straw,Jack Straw,0.6027,True
+Hans Blix,Hans Blix,0.8552,True
+Gray Davis,Gray Davis,0.7644,True
+Guillermo Coria,Guillermo Coria,0.7824,True
+Colin Powell,Colin Powell,0.8234,True
+Andre Agassi,Andre Agassi,0.62,True
+Laura Bush,Laura Bush,0.8193,True
+Hamid Karzai,Hamid Karzai,0.8575,True
+Jacques Chirac,Jacques Chirac,0.692,True
+Jiang Zemin,Jiang Zemin,0.8501,True
+Donald Rumsfeld,Donald Rumsfeld,0.6753,True
+Tony Blair,Tony Blair,0.7352,True
+Guillermo Coria,Guillermo Coria,0.8077,True
+Ariel Sharon,Ariel Sharon,0.7993,True
+Jennifer Capriati,Jennifer Capriati,0.5968,True
+George W Bush,George W Bush,0.7885,True
+Tiger Woods,Tiger Woods,0.6006,True
+Laura Bush,Laura Bush,0.5703,True
+Jose Maria Aznar,Jose Maria Aznar,0.7146,True
+John Ashcroft,John Ashcroft,0.6823,True
+Donald Rumsfeld,Donald Rumsfeld,0.7548,True
+Vladimir Putin,Vladimir Putin,0.7125,True
+Ricardo Lagos,Ricardo Lagos,0.8003,True
+Tiger Woods,Tiger Woods,0.7328,True
+Colin Powell,Colin Powell,0.8488,True
+George W Bush,George W Bush,0.8139,True
+Jennifer Capriati,Jennifer Capriati,0.7681,True
+Michael Bloomberg,Michael Bloomberg,0.8157,True
+Winona Ryder,Winona Ryder,0.8403,True
+Bill Clinton,Bill Clinton,0.7529,True
+Junichiro Koizumi,Junichiro Koizumi,0.834,True
+George W Bush,George W Bush,0.8051,True
+Ricardo Lagos,Ricardo Lagos,0.7888,True
+Colin Powell,Colin Powell,0.5662,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.7673,True
+Amelie Mauresmo,Amelie Mauresmo,0.8226,True
+George W Bush,George W Bush,0.8308,True
+Laura Bush,Laura Bush,0.7467,True
+Ricardo Lagos,Ricardo Lagos,0.8179,True
+George W Bush,George W Bush,0.7762,True
+Nestor Kirchner,Nestor Kirchner,0.5062,True
+Guillermo Coria,Guillermo Coria,0.6523,True
+Hugo Chavez,Hugo Chavez,0.83,True
+Gray Davis,Gray Davis,0.7643,True
+Megawati Sukarnoputri,Megawati Sukarnoputri,0.7226,True
+George W Bush,George W Bush,0.8665,True
+John Ashcroft,John Ashcroft,0.6228,True
+Jose Maria Aznar,Jose Maria Aznar,0.7559,True
+George W Bush,George W Bush,0.7825,True
+Colin Powell,Colin Powell,0.7737,True
+George W Bush,George W Bush,0.6597,True
+David Beckham,David Beckham,0.694,True
+Atal Bihari Vajpayee,Atal Bihari Vajpayee,0.8131,True
+Tony Blair,Tony Blair,0.798,True
+Recep Tayyip Erdogan,Recep Tayyip Erdogan,0.8554,True
+Pete Sampras,Pete Sampras,0.7524,True
+Gray Davis,Gray Davis,0.6086,True
+George W Bush,George W Bush,0.8618,True
+Colin Powell,Colin Powell,0.5943,True
+Laura Bush,Laura Bush,0.66,True
+Jennifer Lopez,Jennifer Lopez,0.7732,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.707,True
+Lleyton Hewitt,Lleyton Hewitt,0.7777,True
+Colin Powell,Colin Powell,0.778,True
+Winona Ryder,Winona Ryder,0.8206,True
+Colin Powell,Colin Powell,0.8049,True
+Hans Blix,Hans Blix,0.7067,True
+George W Bush,George W Bush,0.6783,True
+Donald Rumsfeld,Donald Rumsfeld,0.7463,True
+Alejandro Toledo,Alejandro Toledo,0.6676,True
+Colin Powell,Colin Powell,0.851,True
+Vicente Fox,Vicente Fox,0.762,True
+Alejandro Toledo,Alejandro Toledo,0.7984,True
+George W Bush,George W Bush,0.8384,True
+George W Bush,George W Bush,0.8032,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.7701,True
+Kofi Annan,Kofi Annan,0.8001,True
+Jacques Chirac,Jacques Chirac,0.8178,True
+George W Bush,George W Bush,0.7233,True
+John Ashcroft,John Ashcroft,0.6974,True
+Rudolph Giuliani,Rudolph Giuliani,0.6726,True
+Jennifer Aniston,Jennifer Aniston,0.6365,True
+Lindsay Davenport,Lindsay Davenport,0.7538,True
+George W Bush,George W Bush,0.7047,True
+Lleyton Hewitt,Lleyton Hewitt,0.4258,True
+Tiger Woods,Tiger Woods,0.3983,True
+John Negroponte,John Negroponte,0.8148,True
+Recep Tayyip Erdogan,Recep Tayyip Erdogan,0.6824,True
+Recep Tayyip Erdogan,Recep Tayyip Erdogan,0.6753,True
+Colin Powell,Colin Powell,0.8454,True
+Igor Ivanov,Igor Ivanov,0.551,True
+George W Bush,George W Bush,0.8142,True
+Hugo Chavez,Hugo Chavez,0.8618,True
+Hans Blix,Hans Blix,0.7185,True
+Vicente Fox,Vicente Fox,0.8606,True
+Juan Carlos Ferrero,Juan Carlos Ferrero,0.8329,True
+Donald Rumsfeld,Donald Rumsfeld,0.6616,True
+George W Bush,George W Bush,0.8094,True
+George W Bush,George W Bush,0.8124,True
+Donald Rumsfeld,Donald Rumsfeld,0.8452,True
+Atal Bihari Vajpayee,Atal Bihari Vajpayee,0.6486,True
+Jack Straw,Jack Straw,0.3507,True
+Tom Ridge,Tom Ridge,0.8422,True
+George W Bush,George W Bush,0.7427,True
+Colin Powell,Colin Powell,0.8018,True
+George W Bush,George W Bush,0.7596,True
+Jiang Zemin,Jiang Zemin,0.7321,True
+Recep Tayyip Erdogan,Recep Tayyip Erdogan,0.7262,True
+George W Bush,George W Bush,0.8925,True
+Tony Blair,Tony Blair,0.7345,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.8068,True
+George W Bush,George W Bush,0.7811,True
+Tom Daschle,Tom Daschle,0.4509,True
+Vladimir Putin,Vladimir Putin,0.6441,True
+John Ashcroft,John Ashcroft,0.7823,True
+George W Bush,George W Bush,0.8478,True
+Michael Bloomberg,Michael Bloomberg,0.685,True
+George W Bush,George W Bush,0.7946,True
+Colin Powell,Colin Powell,0.3953,True
+Jennifer Capriati,Jennifer Capriati,0.7087,True
+Amelie Mauresmo,Amelie Mauresmo,0.3867,True
+Donald Rumsfeld,Donald Rumsfeld,0.5929,True
+Colin Powell,Colin Powell,0.8228,True
+Tom Ridge,Tom Ridge,0.8101,True
+Pete Sampras,Pete Sampras,0.7639,True
+Lleyton Hewitt,Lleyton Hewitt,0.739,True
+Colin Powell,Colin Powell,0.77,True
+Ariel Sharon,Ariel Sharon,0.7706,True
+Hamid Karzai,Hamid Karzai,0.7396,True
+Colin Powell,Colin Powell,0.7131,True
+Colin Powell,Colin Powell,0.8729,True
+Nestor Kirchner,Nestor Kirchner,0.745,True
+Winona Ryder,Winona Ryder,0.7589,True
+Vicente Fox,Vicente Fox,0.874,True
+George W Bush,George W Bush,0.7361,True
+Jack Straw,Jack Straw,0.7437,True
+Donald Rumsfeld,Donald Rumsfeld,0.6591,True
+Igor Ivanov,Igor Ivanov,0.8162,True
+Junichiro Koizumi,Junichiro Koizumi,0.8201,True
+George W Bush,George W Bush,0.7631,True
+Tony Blair,Tony Blair,0.4347,True
+Jiang Zemin,Jiang Zemin,0.7765,True
+Gerhard Schroeder,Gerhard Schroeder,0.657,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.5718,True
+Jacques Chirac,Jacques Chirac,0.7168,True
+Gerhard Schroeder,Gerhard Schroeder,0.6545,True
+Vicente Fox,Vicente Fox,0.7161,True
+Serena Williams,Serena Williams,0.764,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.8,True
+Junichiro Koizumi,Junichiro Koizumi,0.8228,True
+Colin Powell,Colin Powell,0.8313,True
+Tom Daschle,Tom Daschle,0.8151,True
+Angelina Jolie,Angelina Jolie,0.4252,True
+George W Bush,George W Bush,0.8325,True
+Colin Powell,Colin Powell,0.7029,True
+George W Bush,George W Bush,0.776,True
+George W Bush,George W Bush,0.8729,True
+Donald Rumsfeld,Donald Rumsfeld,0.8098,True
+Lleyton Hewitt,Lleyton Hewitt,0.7448,True
+Vladimir Putin,Vladimir Putin,0.7256,True
+Tony Blair,Tony Blair,0.6008,True
+Serena Williams,Serena Williams,0.7092,True
+Colin Powell,Colin Powell,0.73,True
+George W Bush,George W Bush,0.7933,True
+Tony Blair,Tony Blair,0.5851,True
+Carlos Menem,Carlos Menem,0.8174,True
+Angelina Jolie,Angelina Jolie,0.6155,True
+Alejandro Toledo,Alejandro Toledo,0.7311,True
+George W Bush,George W Bush,0.8587,True
+Megawati Sukarnoputri,Megawati Sukarnoputri,0.6504,True
+Laura Bush,Laura Bush,0.6029,True
+Tiger Woods,Tiger Woods,0.4712,True
+Gerhard Schroeder,Gerhard Schroeder,0.7533,True
+Mahmoud Abbas,Mahmoud Abbas,0.7495,True
+George W Bush,George W Bush,0.6694,True
+Hugo Chavez,Hugo Chavez,0.7612,True
+Jeremy Greenstock,Jeremy Greenstock,0.71,True
+Hugo Chavez,Hugo Chavez,0.7292,True
+George W Bush,George W Bush,0.839,True
+Naomi Watts,Naomi Watts,0.2739,True
+David Beckham,David Beckham,0.8519,True
+Vladimir Putin,Vladimir Putin,0.7027,True
+Colin Powell,Colin Powell,0.713,True
+Junichiro Koizumi,Junichiro Koizumi,0.8926,True
+Hugo Chavez,Hugo Chavez,0.8407,True
+Jiang Zemin,Jiang Zemin,0.7688,True
+Junichiro Koizumi,Junichiro Koizumi,0.7584,True
+Lleyton Hewitt,Lleyton Hewitt,0.7057,True
+Juan Carlos Ferrero,Juan Carlos Ferrero,0.4464,True
+Colin Powell,Colin Powell,0.6303,True
+George W Bush,George W Bush,0.8932,True
+Bill Clinton,Bill Clinton,0.7788,True
+George W Bush,George W Bush,0.7339,True
+Paul Bremer,Paul Bremer,0.7366,True
+Jack Straw,Jack Straw,0.7207,True
+Tony Blair,Tony Blair,0.5522,True
+Alvaro Uribe,Alvaro Uribe,0.6213,True
+George W Bush,George W Bush,0.8719,True
+Jacques Chirac,Jacques Chirac,0.6805,True
+Nestor Kirchner,Nestor Kirchner,0.7592,True
+Tony Blair,Tony Blair,0.5949,True
+Alejandro Toledo,Alejandro Toledo,0.7628,True
+George W Bush,George W Bush,0.6963,True
+Megawati Sukarnoputri,Megawati Sukarnoputri,0.8542,True
+Hugo Chavez,Hugo Chavez,0.7681,True
+Colin Powell,Colin Powell,0.7736,True
+Jack Straw,Jack Straw,0.6863,True
+Tony Blair,Tony Blair,0.6674,True
+Saddam Hussein,Saddam Hussein,0.7966,True
+Tom Daschle,Tom Daschle,0.8145,True
+Colin Powell,Colin Powell,0.7883,True
+Hugo Chavez,Hugo Chavez,0.7112,True
+George W Bush,George W Bush,0.6515,True
+Saddam Hussein,Saddam Hussein,0.7932,True
+Serena Williams,Serena Williams,0.6861,True
+Mahmoud Abbas,Mahmoud Abbas,0.4596,True
+George W Bush,George W Bush,0.6959,True
+Colin Powell,Colin Powell,0.8269,True
+Vladimir Putin,Vladimir Putin,0.7295,True
+George W Bush,George W Bush,0.8193,True
+Ariel Sharon,Ariel Sharon,0.7518,True
+George W Bush,George W Bush,0.7254,True
+Hugo Chavez,Hugo Chavez,0.6759,True
+George W Bush,George W Bush,0.6282,True
+Nestor Kirchner,Nestor Kirchner,0.7059,True
+Jack Straw,Jack Straw,0.7086,True
+George W Bush,George W Bush,0.842,True
+Junichiro Koizumi,Junichiro Koizumi,0.8153,True
+Kofi Annan,Kofi Annan,0.7617,True
+Jennifer Lopez,Jennifer Lopez,0.7464,True
+Vladimir Putin,Vladimir Putin,0.7641,True
+Gerhard Schroeder,Gerhard Schroeder,0.6566,True
+Tony Blair,Tony Blair,0.696,True
+George W Bush,George W Bush,0.8672,True
+Hugo Chavez,Hugo Chavez,0.6576,True
+John Negroponte,John Negroponte,0.8082,True
+Roh Moo-hyun,Roh Moo-hyun,0.8688,True
+Nestor Kirchner,Nestor Kirchner,0.8144,True
+Roh Moo-hyun,Roh Moo-hyun,0.9111,True
+George W Bush,George W Bush,0.6619,True
+Colin Powell,Colin Powell,0.8754,True
+Tony Blair,Tony Blair,0.5186,True
+George W Bush,George W Bush,0.7296,True
+Megawati Sukarnoputri,Megawati Sukarnoputri,0.7802,True
+George W Bush,George W Bush,0.8502,True
+George W Bush,George W Bush,0.7129,True
+Silvio Berlusconi,Silvio Berlusconi,0.5681,True
+David Beckham,David Beckham,0.6689,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.8086,True
+Megawati Sukarnoputri,Megawati Sukarnoputri,0.7075,True
+Rudolph Giuliani,Rudolph Giuliani,0.78,True
+Gerhard Schroeder,Gerhard Schroeder,0.6183,True
+Juan Carlos Ferrero,Juan Carlos Ferrero,0.7522,True
+Jennifer Capriati,Jennifer Capriati,0.7475,True
+Donald Rumsfeld,Donald Rumsfeld,0.649,True
+Alejandro Toledo,Alejandro Toledo,0.703,True
+Donald Rumsfeld,Donald Rumsfeld,0.7463,True
+Tony Blair,Tony Blair,0.6932,True
+Tony Blair,Tony Blair,0.7302,True
+George W Bush,George W Bush,0.7412,True
+Naomi Watts,Naomi Watts,0.7658,True
+Tony Blair,Tony Blair,0.7422,True
+Juan Carlos Ferrero,Juan Carlos Ferrero,0.6447,True
+Gerhard Schroeder,Gerhard Schroeder,0.7274,True
+Vladimir Putin,Vladimir Putin,0.7742,True
+Pete Sampras,Pete Sampras,0.7253,True
+Roh Moo-hyun,Roh Moo-hyun,0.9144,True
+George W Bush,George W Bush,0.723,True
+Laura Bush,Laura Bush,0.6597,True
+Gerhard Schroeder,Gerhard Schroeder,0.6634,True
+Hamid Karzai,Hamid Karzai,0.6498,True
+Pete Sampras,Pete Sampras,0.8131,True
+Ariel Sharon,Ariel Sharon,0.7183,True
+George Robertson,George Robertson,0.749,True
+Colin Powell,Colin Powell,0.877,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.5166,True
+Donald Rumsfeld,Donald Rumsfeld,0.7569,True
+Hugo Chavez,Hugo Chavez,0.7932,True
+Tony Blair,Tony Blair,0.8424,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.7527,True
+Vladimir Putin,Vladimir Putin,0.7939,True
+Serena Williams,Serena Williams,0.65,True
+Arnold Schwarzenegger,Arnold Schwarzenegger,0.6578,True
+Jennifer Capriati,Jennifer Capriati,0.8519,True
+Colin Powell,Colin Powell,0.7,True
+George W Bush,George W Bush,0.592,True
+Juan Carlos Ferrero,Juan Carlos Ferrero,0.6365,True
+George W Bush,George W Bush,0.6621,True
+Tony Blair,Tony Blair,0.8062,True
+Donald Rumsfeld,Donald Rumsfeld,0.8089,True
+John Negroponte,John Negroponte,0.7916,True
+Gerhard Schroeder,Gerhard Schroeder,0.6911,True
+George W Bush,George W Bush,0.7744,True
+Vladimir Putin,Vladimir Putin,0.7305,True
+Igor Ivanov,Igor Ivanov,0.7838,True
+Tom Ridge,Tom Ridge,0.7704,True
+George Robertson,George Robertson,0.7958,True
+George W Bush,George W Bush,0.7346,True
+Donald Rumsfeld,Donald Rumsfeld,0.6143,True
+Michael Bloomberg,Michael Bloomberg,0.5798,True
+Silvio Berlusconi,Silvio Berlusconi,0.7236,True
+Guillermo Coria,Guillermo Coria,0.5988,True
+Alvaro Uribe,Alvaro Uribe,0.6117,True
+Ariel Sharon,Ariel Sharon,0.8329,True
+George W Bush,George W Bush,0.7418,True
+Roh Moo-hyun,Roh Moo-hyun,0.914,True
+George W Bush,George W Bush,0.8505,True
+Guillermo Coria,Guillermo Coria,0.6824,True
+Donald Rumsfeld,Donald Rumsfeld,0.7296,True
+Andre Agassi,Andre Agassi,0.8063,True
+Gloria Macapagal Arroyo,Gloria Macapagal Arroyo,0.788,True
+Tony Blair,Tony Blair,0.6962,True
+Guillermo Coria,Guillermo Coria,0.8112,True
+Donald Rumsfeld,Donald Rumsfeld,0.6744,True
+Nestor Kirchner,Nestor Kirchner,0.8167,True
+Tony Blair,Tony Blair,0.5445,True
+Atal Bihari Vajpayee,Atal Bihari Vajpayee,0.5914,True
+Paul Bremer,Paul Bremer,0.7962,True
+Donald Rumsfeld,Donald Rumsfeld,0.8152,True
+Lleyton Hewitt,Lleyton Hewitt,0.4838,True
+Angelina Jolie,Angelina Jolie,0.739,True
+Gerhard Schroeder,Gerhard Schroeder,0.6324,True
+Andre Agassi,Andre Agassi,0.7801,True
+Tony Blair,Tony Blair,0.5829,True
+Jean Chretien,Jean Chretien,0.7236,True
+Luiz Inacio Lula da Silva,Luiz Inacio Lula da Silva,0.6735,True
+Jacques Chirac,Jacques Chirac,0.835,True
+Tom Ridge,Tom Ridge,0.7978,True
+George W Bush,George W Bush,0.7533,True
+Colin Powell,Colin Powell,0.7944,True
+Gerhard Schroeder,Gerhard Schroeder,0.6119,True
+George W Bush,George W Bush,0.8112,True
+Jean Chretien,Jean Chretien,0.6875,True
+Mahmoud Abbas,Mahmoud Abbas,0.6887,True
+Bill Clinton,Bill Clinton,0.7353,True

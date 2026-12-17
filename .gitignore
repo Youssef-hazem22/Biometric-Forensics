@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+.pytest_cache/
+
+# Datasets
+dataset/
+datasets/
+LFW/
+SOCOFing/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

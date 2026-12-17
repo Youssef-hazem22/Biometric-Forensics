@@ -1,0 +1,2 @@
+Threshold,Validation_EER,Test_FAR,Test_FRR,Test_TAR,Genuine_Attempts,Impostor_Attempts,Reference_Images,Validation_Images,Testing_Images
+0.3820494779806831,0.007770749967729437,0.00896488152258391,0.009922822491730982,0.9900771775082691,907,55327,1481,635,907

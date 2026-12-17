@@ -1,0 +1,24 @@
+Condition,HTER,System
+Blur 11x11,47.414463101198336,Face Recognition
+Blur 3x3,1.443237478988559,Face Recognition
+Blur 5x5,2.3876226797043034,Face Recognition
+Blur 7x7,10.440652845807653,Face Recognition
+Blur 9x9,28.190576029786545,Face Recognition
+Clean,0.9443852007157446,Face Recognition
+Gaussian 0.05,1.7387532307914761,Face Recognition
+Gaussian 0.10,16.855242467511342,Face Recognition
+Gaussian 0.15,43.22934552750014,Face Recognition
+Gaussian 0.20,49.88974641675855,Face Recognition
+Salt Pepper 0.05,38.830046812586986,Face Recognition
+Salt Pepper 0.10,49.94487320837927,Face Recognition
+Salt Pepper 0.15,50.0,Face Recognition
+Salt Pepper 0.20,50.0,Face Recognition
+Easy - CR,6.74,Fingerprint Recognition
+Easy - Obl,6.05,Fingerprint Recognition
+Easy - Zcut,0.8,Fingerprint Recognition
+Medium - CR,15.12,Fingerprint Recognition
+Medium - Obl,19.34,Fingerprint Recognition
+Medium - Zcut,6.39,Fingerprint Recognition
+Hard - CR,5.87,Fingerprint Recognition
+Hard - Obl,24.76,Fingerprint Recognition
+Hard - Zcut,22.31,Fingerprint Recognition
