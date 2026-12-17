@@ -41,42 +41,45 @@ The project consists of two main processing pipelines: Face Recognition and Fing
 
 ```mermaid
 flowchart TD
-    A["Biometric Forensics Project"]
+    A(["Biometric Forensics"])
 
-    A --> B["Face Recognition"]
-    A --> C["Fingerprint Recognition"]
+    subgraph FACE["Face Recognition"]
+        direction TB
+        B1[("LFW Dataset")] --> B2["Data Preparation"]
+        B2 --> B3["Feature Extraction<br/>Face Embeddings"]
+        B3 --> B4["Identification & Verification"]
+        B4 --> B5["Noise & Blur Tests"]
+    end
 
-    B --> D["LFW Dataset"]
-    C --> E["SOCOFing Dataset"]
+    subgraph FINGER["Fingerprint Recognition"]
+        direction TB
+        C1[("SOCOFing Dataset")] --> C2["Data Preparation"]
+        C2 --> C3["Feature Extraction<br/>Fingerprint Features"]
+        C3 --> C4["Identification & Verification"]
+        C4 --> C5["Noise & Blur Tests"]
+        C4 --> C6["Alteration Tests"]
+    end
 
-    D --> F["Data Preparation"]
-    E --> G["Data Preparation"]
+    A --> B1
+    A --> C1
 
-    F --> H["Feature Extraction"]
-    G --> I["Feature Extraction"]
+    B5 --> R["Results Analysis<br/>Identification Error Rate · HTER"]
+    C5 --> R
+    C6 --> R
 
-    H --> J["Face Embeddings"]
-    I --> K["Fingerprint Features"]
+    R --> S["Final Comparison"]
+    S --> T(["CSV Reports & Charts"])
 
-    J --> L["Identification"]
-    J --> M["Verification"]
+    classDef face fill:#e8f1fb,stroke:#4a7fb5,color:#1a1a1a
+    classDef finger fill:#eaf5ec,stroke:#4f9464,color:#1a1a1a
+    classDef shared fill:#f2f2f2,stroke:#777,color:#1a1a1a
 
-    K --> N["Identification"]
-    K --> O["Verification"]
+    class B1,B2,B3,B4,B5 face
+    class C1,C2,C3,C4,C5,C6 finger
+    class A,R,S,T shared
 
-    L --> P["Noise Experiments"]
-    M --> P
-
-    N --> Q["Noise Experiments"]
-    O --> Q
-
-    Q --> R["Fingerprint Alteration Experiments"]
-
-    P --> S["Results Analysis"]
-    R --> S
-
-    S --> T["Final Comparison"]
-    T --> U["CSV Reports and Visualization Charts"]
+    style FACE fill:none,stroke:#4a7fb5
+    style FINGER fill:none,stroke:#4f9464
 ```
 
 ### Pipeline Stages
